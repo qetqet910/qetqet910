@@ -117,8 +117,8 @@
             "image": "https://assets.tcgdex.net/en/xy/xy6/87/low.png"
           }
         ],
-        "imageUrl": "https://assets.tcgdex.net/en/xy/xy6/61/low.webp",
-        "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy6/61/low.png"
+        "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/11/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/bw/dv1/11/low.png"
       },
       "locked": false,
       "visible": true,
@@ -385,7 +385,7 @@
   "templateId": "minimal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795616282862_9nlmw",
-    "updatedAt": "2026-11-25T14:18:05.885Z"
+    "revision": "rev_1796035455922_udlyi",
+    "updatedAt": "2026-11-30T10:44:18.912Z"
   }
 }
