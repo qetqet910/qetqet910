@@ -260,111 +260,111 @@
         "height": 328
       },
       "config": {
-        "searchQuery": "Pikachu",
+        "searchQuery": "Gyarados",
         "searchCards": [
           {
-            "id": "fut2020-1",
-            "name": "Pikachu on the Ball",
-            "image": "https://assets.tcgdex.net/en/swsh/fut2020/1/low.png"
+            "id": "hgss1-4",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/hgss/hgss1/4/low.png"
           },
           {
-            "id": "basep-1",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/base/basep/1/low.png"
+            "id": "gym2-5",
+            "name": "Giovanni's Gyarados",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/5/low.png"
           },
           {
-            "id": "basep-4",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/base/basep/4/low.png"
+            "id": "ru1-6",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/pl/ru1/6/low.png"
           },
           {
-            "id": "cel25-5",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/swsh/cel25/5/low.png"
+            "id": "base1-6",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/base/base1/6/low.png"
           },
           {
-            "id": "cel25-6",
-            "name": "Flying Pikachu V",
-            "image": "https://assets.tcgdex.net/en/swsh/cel25/6/low.png"
+            "id": "col1-7",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/col/col1/7/low.png"
           },
           {
-            "id": "ru1-7",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pl/ru1/7/low.png"
+            "id": "base4-7",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/base/base4/7/low.png"
           },
           {
-            "id": "cel25-7",
-            "name": "Flying Pikachu VMAX",
-            "image": "https://assets.tcgdex.net/en/swsh/cel25/7/low.png"
+            "id": "ex8-8",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/ex/ex8/8/low.png"
           },
           {
-            "id": "cel25-8",
-            "name": "Surfing Pikachu V",
-            "image": "https://assets.tcgdex.net/en/swsh/cel25/8/low.png"
+            "id": "ex13-8",
+            "name": "Gyarados δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex13/8/low.png"
           },
           {
-            "id": "P-A-009",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/tcgp/P-A/009/low.png"
+            "id": "base5-8",
+            "name": "Dark Gyarados",
+            "image": "https://assets.tcgdex.net/en/base/base5/8/low.png"
           },
           {
-            "id": "cel25-9",
-            "name": "Surfing Pikachu VMAX",
-            "image": "https://assets.tcgdex.net/en/swsh/cel25/9/low.png"
+            "id": "ecard3-11",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard3/11/low.png"
           },
           {
-            "id": "pop6-9",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/pop6/9/low.png"
+            "id": "lc-12",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/lc/lc/12/low.png"
           },
           {
-            "id": "det1-10",
-            "name": "Detective Pikachu",
-            "image": "https://assets.tcgdex.net/en/sm/det1/10/low.png"
+            "id": "gym2-13",
+            "name": "Misty's Gyarados",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/13/low.png"
           },
           {
-            "id": "pop5-12",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/pop5/12/low.png"
+            "id": "sm115-16",
+            "name": "Gyarados GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/16/low.png"
           },
           {
-            "id": "np-12",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/np/12/low.png"
+            "id": "sm4-18",
+            "name": "Gyarados GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm4/18/low.png"
           },
           {
-            "id": "pop5-13",
-            "name": "Pikachu δ",
-            "image": "https://assets.tcgdex.net/en/pop/pop5/13/low.png"
+            "id": "A1a-018",
+            "name": "Gyarados ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A1a/018/low.png"
           },
           {
-            "id": "pop4-13",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/pop4/13/low.png"
+            "id": "dp7-19",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/dp/dp7/19/low.png"
           },
           {
-            "id": "P-A-015",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/tcgp/P-A/015/low.png"
+            "id": "xy7-20",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/xy/xy7/20/low.png"
           },
           {
-            "id": "pop9-15",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/pop9/15/low.png"
+            "id": "xy7-21",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/xy/xy7/21/low.png"
           },
           {
-            "id": "pop2-16",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/pop/pop2/16/low.png"
+            "id": "swsh10.5-022",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/022/low.png"
           },
           {
-            "id": "sv04.5-018",
-            "name": "Pikachu",
-            "image": "https://assets.tcgdex.net/en/sv/sv04.5/018/low.png"
+            "id": "g1-23",
+            "name": "Gyarados",
+            "image": "https://assets.tcgdex.net/en/xy/g1/23/low.png"
           }
         ],
-        "imageUrl": "https://assets.tcgdex.net/en/swsh/cel25/5/low.webp",
-        "cardRawUrl": "https://assets.tcgdex.net/en/swsh/cel25/5/low.png"
+        "imageUrl": "https://assets.tcgdex.net/en/xy/xy7/21/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy7/21/low.png"
       },
       "locked": false,
       "visible": true,
@@ -385,7 +385,7 @@
   "templateId": "minimal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796035455922_udlyi",
-    "updatedAt": "2026-11-30T10:44:18.912Z"
+    "revision": "rev_1796035595954_s5yq1",
+    "updatedAt": "2026-11-30T10:46:38.519Z"
   }
 }
